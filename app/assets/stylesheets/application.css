@@ -140,7 +140,20 @@ a:hover { text-decoration: underline; }
 .bdv-year-card li i { color: var(--bdv-purple); }
 
 /* Patička */
-.bdv-footer { background: var(--bdv-purple-deep); color: rgba(255, 255, 255, .8); padding: 3rem 0 1.5rem; margin-top: 4rem; }
+.bdv-sponsors { margin-top: 4rem; padding: 3rem 0 3.5rem; background: var(--bdv-mint-pale); border-top: 4px solid var(--bdv-mint); text-align: center; }
+/* na uvodni strance navazuje na mentolovy pruh detskeho zavodu, proto bily podklad bez mezery */
+main:has(> .bdv-kids:last-child) + .bdv-sponsors { margin-top: 0; background: #fff; border-top: 0; }
+.bdv-sponsors-title { font-size: 2rem; color: var(--bdv-purple-deep); margin-bottom: .25rem; }
+.bdv-sponsors-lead { color: var(--bdv-muted); margin-bottom: 2rem; }
+.bdv-sponsor { display: flex; align-items: center; justify-content: center; height: 150px; padding: 1.5rem; background: #fff; border-radius: 1rem; border-bottom: 5px solid var(--bdv-purple); box-shadow: 0 10px 30px rgba(46, 18, 51, .12); transition: transform .15s ease, box-shadow .15s ease; }
+.bdv-sponsor:hover { transform: translateY(-4px); box-shadow: 0 16px 36px rgba(46, 18, 51, .2); }
+.bdv-sponsor img { max-width: 100%; max-height: 100%; width: auto; height: auto; object-fit: contain; }
+.bdv-sponsor img[src*="fanuc"] { max-height: 38px; }
+.bdv-sponsor img[src*="trojanovice"] { max-height: 40px; }
+.bdv-sponsor img[src*="pustevny"] { max-height: 64px; }
+@media (max-width: 575.98px) { .bdv-sponsor { height: 110px; padding: 1rem; } .bdv-sponsor img[src*="fanuc"] { max-height: 26px; } }
+
+.bdv-footer { background: var(--bdv-purple-deep); color: rgba(255, 255, 255, .8); padding: 3rem 0 1.5rem; }
 .bdv-footer h2 { color: #fff; font-size: 1.4rem; text-transform: uppercase; letter-spacing: .04em; }
 .bdv-footer a { color: var(--bdv-mint); }
 .bdv-footer a:hover { color: #fff; }

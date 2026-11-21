@@ -1,0 +1,24 @@
+<%
+  # [nazev, soubor v app/assets/images/sponsors, odkaz]
+  sponsors = [
+    ['FANUC',            'fanuc.svg',       'https://www.fanuc.eu/cz-cs'],
+    ['Pustevny',         'pustevny.png',    'https://pustevny.cz/'],
+    ['Obec Trojanovice', 'trojanovice.png', 'https://www.trojanovice.cz/'],
+    ['JP Wax',           'jpwax.png',       'https://www.jpwax.cz/'],
+  ]
+%>
+<section class="bdv-sponsors">
+  <div class="container">
+    <h2 class="bdv-sponsors-title">Partneři závodu</h2>
+    <p class="bdv-sponsors-lead">Děkujeme, že <%= RACE[:edition] %>. ročník podporují</p>
+    <div class="row g-3 g-lg-4 justify-content-center">
+      <% sponsors.each do |name, file, url| %>
+        <div class="col-6 col-lg-3">
+          <%= link_to url, class: 'bdv-sponsor', target: '_blank', rel: 'noopener', title: name do %>
+            <%= image_tag "sponsors/#{file}", alt: name, loading: 'lazy' %>
+          <% end %>
+        </div>
+      <% end %>
+    </div>
+  </div>
+</section>
