@@ -8,7 +8,7 @@
         <% case RACE[:registration]
            when :closed, :finished %>
           <div class="bdv-note">
-            <p><i class="bi bi-info-circle me-2"></i>Zastavili jsme on-line přihlašování. Pokud máte zájem se závodu zúčastnit, určitě přijďte, přihlásit se můžete v den závodu při prezenci.</p>
+            <p><i class="bi bi-info-circle me-2"></i>On-line přihlašování jsme ukončili. Pokud máte zájem se závodu zúčastnit, určitě přijďte – přihlásit se můžete ještě v sobotu <%= short_date(RACE[:date]) %> před startem při prezenci před Hotelem Ráztoka (9:00 – 11:00). Startovné na místě je <%= RACE[:fee_late] %>&nbsp;Kč.</p>
           </div>
 
         <% when :soon %>

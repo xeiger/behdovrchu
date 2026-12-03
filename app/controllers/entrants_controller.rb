@@ -7,6 +7,9 @@ class EntrantsController < ApplicationController
   end
 
   def create
+    # formular otevreny pred ukoncenim prihlasovani uz nesmi projit
+    return redirect_to(new_entrant_path) unless RACE[:registration] == :open
+
     @entrant = Entrant.new(entrant_params)
 
     if Entrant.where(archived: false).count < 300 and @entrant.save

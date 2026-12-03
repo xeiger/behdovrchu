@@ -98,7 +98,7 @@
                when :open %>
               <p>Spustili jsme registraci do závodu. Pro přihlášení použijte <%= link_to 'webový formulář', new_entrant_path %>.</p>
             <% when :closed %>
-              <p>Zastavili jsme on-line přihlašování. Pokud máte zájem se závodu zúčastnit, určitě přijďte, přihlásit se můžete v den závodu při prezenci.</p>
+              <p>On-line přihlašování jsme ukončili. Pokud máte zájem se závodu zúčastnit, určitě přijďte – přihlásit se můžete ještě v sobotu <%= short_date(RACE[:date]) %> před startem při prezenci před Hotelem Ráztoka (9:00 – 11:00). Startovné na místě je <%= RACE[:fee_late] %>&nbsp;Kč.</p>
             <% else %>
               <p>V brzké době spustíme registraci do závodu. Sledujte náš <%= link_to 'facebook – BehDoVrchu', 'https://www.facebook.com/BehDoVrchu/', target: '_blank', rel: 'noopener' %>.</p>
             <% end %>
