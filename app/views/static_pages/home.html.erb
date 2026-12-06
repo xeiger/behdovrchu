@@ -87,7 +87,7 @@
         <div class="col-md-6">
           <div class="bdv-card">
             <h3><i class="bi bi-list-ol"></i>Výsledky závodu</h3>
-            <p>Přidali jsme na web výsledky, jsou k dispozici i ke stažení ve formátu .pdf. Více <%= link_to 'zde', results_page_path %>.</p>
+            <p>Přidali jsme na web výsledky<%= ', jsou k dispozici i ke stažení ve formátu .pdf' if RACE[:results_pdf] %>. Více <%= link_to 'zde', results_page_path %>.</p>
           </div>
         </div>
       <% else %>
