@@ -13,5 +13,5 @@ RACE = {
   # :closed   = on-line prihlasovani zastaveno, prihlasit se lze na miste
   # :finished = zavod probehl, na webu jsou vysledky
   registration: :finished,
-  results_pdf: false,                       # true az budou nahrana PDF s vysledky
+  results_pdf: true,                        # true az budou nahrana PDF s vysledky
 }.freeze
