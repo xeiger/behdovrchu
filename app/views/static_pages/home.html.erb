@@ -78,18 +78,26 @@
     <h2 class="bdv-section-title">Aktuálně</h2>
     <div class="row g-4">
       <% if RACE[:registration] == :finished %>
-        <div class="col-md-6">
+        <div class="<%= RACE[:photos] ? 'col-md-6 col-lg-4' : 'col-md-6' %>">
           <div class="bdv-card">
             <h3><i class="bi bi-trophy"></i>Závod je za námi</h3>
             <p>Děkujeme všem za účast. Jsme rádi, že zůstáváte věrni tomuto tradičnímu závodu, a již nyní Vás zveme na další ročník, který se uskuteční první sobotu v prosinci, tj. <%= short_date(next_race_date) %>.</p>
           </div>
         </div>
-        <div class="col-md-6">
+        <div class="<%= RACE[:photos] ? 'col-md-6 col-lg-4' : 'col-md-6' %>">
           <div class="bdv-card">
             <h3><i class="bi bi-list-ol"></i>Výsledky závodu</h3>
             <p>Přidali jsme na web výsledky<%= ', jsou k dispozici i ke stažení ve formátu .pdf' if RACE[:results_pdf] %>. Více <%= link_to 'zde', results_page_path %>.</p>
           </div>
         </div>
+        <% if RACE[:photos] %>
+          <div class="col-md-6 col-lg-4">
+            <div class="bdv-card">
+              <h3><i class="bi bi-camera"></i>Fotky ze závodu</h3>
+              <p>Do galerie jsme přidali odkazy na fotky z letošního ročníku. Prohlédnout si je můžete <%= link_to 'zde', gallery_page_path %>.</p>
+            </div>
+          </div>
+        <% end %>
       <% else %>
         <div class="col-md-6">
           <div class="bdv-card">

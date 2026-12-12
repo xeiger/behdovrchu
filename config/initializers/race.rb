@@ -14,4 +14,5 @@ RACE = {
   # :finished = zavod probehl, na webu jsou vysledky
   registration: :finished,
   results_pdf: true,                        # true az budou nahrana PDF s vysledky
+  photos: true,                             # true az budou v galerii fotky z tohoto rocniku
 }.freeze
